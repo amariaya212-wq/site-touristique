@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réservation – EXPLORE TUNISIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body data-page="reservation">
+<header class="nav"><a href="index.html" class="logo">EXPLORE TUNISIA</a><button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button><nav id="menu"><a href="index.html" data-page="accueil">Accueil</a><a href="destinations.html" data-page="destinations">Destinations</a><a href="hebergements.html" data-page="hebergements">Hébergements</a><a href="reservation.html" data-page="reservation" class="btn small">Réservation</a></nav></header>
+<main>
+<section class="page active">
+  <div class="wrap narrow">
+    <h1>Demande de réservation</h1>
+    <p class="notice">Ce site n'est pas connecté à un système de disponibilités. Votre demande n'est <strong>pas une réservation confirmée</strong> : l'établissement vous répondra pour confirmer la disponibilité et le tarif.</p>
+    <form id="bookForm" novalidate>
+      <label>Destination <select id="bDest" required></select></label>
+      <label>Hébergement <select id="bAcc" required></select></label>
+      <div class="row">
+        <label>Arrivée <input type="date" id="bIn" required></label>
+        <label>Départ <input type="date" id="bOut" required></label>
+        <label>Personnes <input type="number" id="bPers" min="1" value="2" required></label>
+      </div>
+      <label>Nom complet <input type="text" id="bName" required></label>
+      <label>E-mail <input type="email" id="bMail" required></label>
+      <div class="summary" id="bSummary" aria-live="polite"></div>
+      <p id="bErr" class="error" role="alert"></p>
+      <button class="btn" type="submit">Envoyer la demande</button>
+    </form>
+    <div id="bOk" class="notice ok" hidden></div>
+  </div>
+</section>
+</main>
+<dialog id="modal"><button class="close" id="mClose" aria-label="Fermer">×</button><div id="mBody"></div></dialog>
+<footer><p>EXPLORE TUNISIA · Les informations sont indicatives et à vérifier avant tout voyage.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

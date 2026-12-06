@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXPLORE TUNISIA – Découvrez la Tunisie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body data-page="accueil">
+<header class="nav"><a href="index.html" class="logo">EXPLORE TUNISIA</a><button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button><nav id="menu"><a href="index.html" data-page="accueil">Accueil</a><a href="destinations.html" data-page="destinations">Destinations</a><a href="hebergements.html" data-page="hebergements">Hébergements</a><a href="reservation.html" data-page="reservation" class="btn small">Réservation</a></nav></header>
+<main>
+<section class="page active">
+  <div class="hero">
+    <div class="hero-slides">
+    <img class="hero-img active" src="images/hammamet.jpg" alt="La plage de Hammamet-Sud, Tunisie" data-place="Hammamet" data-fallbacks="https://commons.wikimedia.org/wiki/Special:FilePath/Hammamet-Sud_beach_R05.jpg?width=1600">
+    <img class="hero-img" src="images/djerba.jpg" alt="Côte de l'île de Djerba, Tunisie" data-place="Djerba" data-fallbacks="https://commons.wikimedia.org/wiki/Special:FilePath/Djerba_coast.jpg?width=1600">
+    <img class="hero-img" src="images/douz.jpg" alt="Dromadaires et voyageurs dans le Sahara tunisien" data-place="Douz et le Sahara" data-fallbacks="https://commons.wikimedia.org/wiki/Special:FilePath/Tunisia_Sahara.jpg?width=1600">
+    <img class="hero-img" src="images/mahdia.jpg" alt="Le fort Bordj el Kebir à Mahdia, Tunisie" data-place="Mahdia" data-fallbacks="https://commons.wikimedia.org/wiki/Special:FilePath/Fuerte_Bordj_el_Kebir,_Mahdia,_T%C3%BAnez,_2016-09-03,_DD_34-36_HDR.jpg?width=1600">
+    <img class="hero-img" src="images/tabarka.jpg" alt="Vue de Tabarka, Tunisie" data-place="Tabarka" data-fallbacks="https://commons.wikimedia.org/wiki/Special:FilePath/TabarkaTunisia_Dec2014_16.JPG?width=1600">
+  </div>
+    <p class="hero-caption" id="heroCaption" aria-live="off"></p>
+    <div class="hero-text">
+      <h1>EXPLORE TUNISIA</h1>
+      <p class="slogan">Découvrez la Tunisie, vivez des expériences inoubliables</p>
+      <form class="searchbar" id="heroSearch">
+        <input type="search" id="heroQuery" placeholder="Djerba, Douz, Tabarka…" aria-label="Rechercher une destination">
+        <button class="btn" type="submit">Rechercher</button>
+      </form>
+      <p id="heroMsg" class="msg"></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <h2>Un guide pour préparer votre séjour</h2>
+    <p class="lead">Explore Tunisia réunit des destinations, des idées d'activités, des conseils pratiques et des hébergements. Vous comparez, puis vous envoyez une demande de réservation à l'établissement.</p>
+    <h2>Destinations populaires</h2>
+    <div class="grid" id="popularGrid"></div>
+    <p class="center"><a class="btn" href="destinations.html">Découvrir les destinations</a></p>
+    <h2>Hébergements recommandés</h2>
+    <div class="grid" id="recoGrid"></div>
+    <h2>Pourquoi choisir Explore Tunisia ?</h2>
+    <div class="grid why">
+      <div class="card pad"><h3>Informations claires</h3><p>Localisation, activités, conseils et budget pour chaque destination.</p></div>
+      <div class="card pad"><h3>Prix honnêtes</h3><p>Un tarif non vérifié est affiché « Prix à confirmer », jamais inventé.</p></div>
+      <div class="card pad"><h3>Demande transparente</h3><p>Votre demande est envoyée à l'établissement, qui confirme la disponibilité.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="modal"><button class="close" id="mClose" aria-label="Fermer">×</button><div id="mBody"></div></dialog>
+<footer><p>EXPLORE TUNISIA · Les informations sont indicatives et à vérifier avant tout voyage.</p><p>Photos : Wikimedia Commons, licences Creative Commons. Hammamet : Marc Ryckaert (CC BY-SA) ; Mahdia : Diego Delso (CC BY-SA) ; Douz : Alexey Krapukhin (CC BY) ; Kélibia : Noomen9 ; Aïn Draham : Dalilayakoubidalkamary ; Djerba, Tabarka et Ksar Ghilane : voir la page du fichier sur Commons.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
